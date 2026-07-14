@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Omar Vega </title>
+    <!-- Fuentes y Fuentes de Iconos Brutales -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@900&family=Roboto:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ==========================================================================
+       1. PRELOADER DE EMERGENCIA CON MOTOR DE CARGA
+       ========================================================================== -->
+    <div id="preloader-overlay">
+        <!-- Contenedor del Porcentaje de Carga -->
+        <div id="loader-container">
+            <div class="loading-circle"></div>
+            <div id="loading-percentage">0%</div>
+            <div class="loader-status">INICIALIZANDO COMPONENTES...</div>
+        </div>
+
+        <!-- Animación de Salida del Auto -->
+        <div id="car-animation-container" class="hidden">
+            <div class="car-wrapper">
+                <i class="fas fa-car-side car-icon"></i>
+                <div class="speed-lines">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+            <h1 class="intro-text">OMAR VEGA</h1>
+        </div>
+
+        <!-- Pantalla de Diagnóstico por Fallo de Red -->
+        <div id="error-diagnose-container" class="hidden">
+            <i class="fas fa-exclamation-triangle pulse-error"></i>
+            <h2 class="error-title">SISTEMA INTERRUMPIDO</h2>
+            <div class="ai-box">
+                <div class="ai-header">DIAGNÓSTICO IA DE EMERGENCIA:</div>
+                <p id="ai-diagnose-text">Analizando registros de sockets...</p>
+            </div>
+            <button id="btn-retry" class="btn-primary">Cargar de nuevo</button>
+        </div>
+    </div>
+
+    <!-- ==========================================================================
+       2. BARRA DE NAVEGACIÓN (NAVBAR NEÓN)
+       ========================================================================== -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#inicio" class="logo">OMAR VEGA<span class="divider"> //</span></a>
+            <ul class="nav-links">
+                <li><a href="#inicio" class="active">Inicio</a></li>
+                <li><a href="#sobre-mi">Sobre Mí</a></li>
+                <li><a href="#pasiones">Pasiones</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ==========================================================================
+       3. SECCIÓN BIENVENIDA (HERO RADICAL)
+       ========================================================================== -->
+    <header id="inicio" class="hero-section">
+        <div class="hero-content">
+            <h1>Omar Vega</h1>
+            <p>Construyendo código limpio, optimizando motores de alto rendimiento y empujando los límites de la fuerza física a diario.</p>
+            <a href="#contacto" class="btn-primary">Iniciar Proyecto</a>
+        </div>
+    </header>
+
+    <!-- ==========================================================================
+       4. SECCIÓN SOBRE MÍ (CON TU FOTO REEMPLAZANDO EL ENGRANAJE)
+       ========================================================================== -->
+    <section id="sobre-mi" class="about-section">
+        <div class="section-container grid-2-col">
+            
+            <!-- LADO IZQUIERDO: TU FOTO INTEGRADA TOTALMENTE -->
+            <div class="about-left">
+                <div class="profile-circle">
+                    <!-- Tu foto vinculada con los ajustes para que se adapte sin estirarse -->
+                    <img src="1000044574.jpg" alt="Omar Vega" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+                </div>
+            </div>
+
+            <!-- LADO DERECHO: DESCRIPCIÓN -->
+            <div class="about-right">
+                <h2 class="section-title">Sobre Mí</h2>
+                <p>Soy un apasionado de la precisión técnica, ya sea bajo el cofre de un auto diagnosticando fallas complejas mecánicas, o estructurando el código de una plataforma web moderna y responsiva.</p>
+                <p>Mi enfoque se basa en la disciplina absoluta: la misma constancia y enfoque milimétrico que aplico en el taller y en el desarrollo de software, la llevo al gimnasio para superar mis límites físicos día con día.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       5. SECCIÓN PASIONES (TARJETAS DINÁMICAS)
+       ========================================================================== -->
+    <section id="pasiones" class="passions-section section-container">
+        <h2 class="section-title center">Mis Pasiones</h2>
+        <p class="section-subtitle center">Los pilares que exigen mi enfoque diario al 100%</p>
+        
+        <div class="cards-container">
+            <!-- Mecánica -->
+            <div class="card">
+                <div class="card-icon"><i class="fas fa-wrench"></i></div>
+                <h3>Mecánica Automotriz</h3>
+                <ul>
+                    <li><i class="fas fa-check"></i> Afinación</li>
+                    <li><i class="fas fa-check"></i> Ajustes </li>
+                    <li><i class="fas fa-check"></i> Cambio de balatas </li>
+                    <li><i class="fas fa-check"></i> Reparaciones de Precisión</li>
+                    <li><i class="fas fa-check"></i> Etc.</li>
+                </ul>
+            </div>
+            <!-- Programación -->
+            <div class="card">
+                <div class="card-icon"><i class="fas fa-code"></i></div>
+                <h3>Desarrollo Frontend</h3>
+                <ul>
+                    <li><i class="fas fa-check"></i> HTML5 & CSS3 Avanzado</li>
+                    <li><i class="fas fa-check"></i> JavaScript Interactivo</li>
+                    <li><i class="fas fa-check"></i> Sitios Web Responsivos</li>
+                </ul>
+            </div>
+            <!-- Fitness -->
+            <div class="card">
+                <div class="card-icon"><i class="fas fa-dumbbell"></i></div>
+                <h3>Cultura Fitness</h3>
+                <ul>
+                    <li><i class="fas fa-check"></i> Entrenamiento de Fuerza</li>
+                    <li><i class="fas fa-check"></i> Hipertrofia y Disciplina</li>
+                    <li><i class="fas fa-check"></i> Enfoque Mental en el Gym</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    
+    <!-- ==========================================================================
+       7. SECCIÓN CONTACTO (FORMULARIO DIRECTO A WHATSAPP APP)
+       ========================================================================== -->
+    <section id="contacto" class="contact-section section-container max-width-600">
+        <h2 class="section-title center">Contacto Directo</h2>
+        
+        <form id="whatsappForm" class="contact-form">
+            <div class="form-group">
+                <label for="nombre">Nombre Completo</label>
+                <input type="text" id="nombre" placeholder="Escribe tu nombre" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Correo Electrónico</label>
+                <input type="email" id="email" placeholder="nombre@correo.com" required>
+            </div>
+            <div class="form-group">
+                <label for="telefono">Número de Celular</label>
+                <input type="tel" id="telefono" placeholder="Ej: 5512345678" required>
+            </div>
+            <div class="form-group">
+                <label for="motivo">Motivo del Mensaje</label>
+                <select id="motivo" required>
+                    <option value="" disabled selected>Selecciona una opción</option>
+                    <option value="Mecánica / Taller">Servicio Mecánico Automotriz</option>
+                    <option value="Desarrollo Web">Cotización de Página Web</option>
+                    <option value="Otro Asunto">Otro Motivo</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="mensaje">Detalles del Proyecto / Falla</label>
+                <textarea id="mensaje" rows="5" placeholder="Describe a detalle lo que necesitas..." required></textarea>
+            </div>
+            <button type="submit" class="btn-submit">Enviar Mensaje Directo</button>
+        </form>
+    </section>
+
+    <!-- ==========================================================================
+       8. WIDGET DE CHAT CON IA (ASISTENTE INTEGRADO)
+       ========================================================================== -->
+    <button id="chat-trigger-btn"><i class="fas fa-robot"></i></button>
+    
+    <div id="ai-chat-widget" class="chat-collapsed">
+        <div id="chat-header">
+            <div class="chat-user-info">
+                <div class="chat-avatar"><i class="fas fa-headset"></i></div>
+                <div>
+                    <h4>Asistente Alfa</h4>
+                    <span class="chat-status">🟢 Sistema Online</span>
+                </div>
+            </div>
+            <button id="close-chat-btn"><i class="fas fa-times"></i></button>
+        </div>
+        <div id="chat-body">
+            <div class="message bot-message">¡Qué onda! Soy el asistente virtual del sitio. Pregúntame sobre mecánica, desarrollo web.</div>
+        </div>
+        <form id="chat-input-area">
+            <input type="text" id="chat-message-input" placeholder="Escribe tu mensaje..." autocomplete="off">
+            <button type="submit" id="send-chat-btn"><i class="fas fa-paper-plane"></i></button>
+        </form>
+    </div>
+
+    <!-- COMPATIBILIDAD CON RELOJES SMARTWATCH -->
+    <div class="smartwatch-view">
+        <h1>Omar Vega</h1>
+        <p>Omar Vega</p>
+        <i class="fas fa-bolt" style="color: var(--accent-orange); font-size: 2rem;"></i>
+    </div>
+
+    <!-- ==========================================================================
+       9. FOOTER (CON TU INSTAGRAM REDIRIGIDO)
+       ========================================================================== -->
+    <footer class="footer">
+        <div class="social-icons">
+            <a href="https://www.instagram.com/omar_vega1234?igsh=eGNwNnNtY3NyZzBm" target="_blank" rel="noopener noreferrer" title="Sígueme en Instagram">
+                <i class="fab fa-instagram"></i>
+            </a>
+        </div>
+        <p class="copyright">&copy; 2026 Omar Vega. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- Vinculación del Script -->
+    <script src="script.js"></script>
+</body>
+</html>

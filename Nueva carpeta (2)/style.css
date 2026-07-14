@@ -1,0 +1,360 @@
+/* ==========================================================================
+   ESTILOS BRUTALES - ACTUALIZADOS PARA LA FOTO DE PERFIL
+   ========================================================================== */
+
+:root {
+    --bg-dark: #0f1115;
+    --card-bg: #161920;
+    --text-main: #ffffff;
+    --text-muted: #a0a5b5;
+    --accent-orange: #ff0000;
+    --accent-blue: #00ff2a;
+    --border-color: #262b36;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* --- CONTENEDORES GENERALES --- */
+.section-container {
+    padding: 80px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.grid-2-col {
+    display: table;
+    width: 100%;
+    table-layout: fixed;
+}
+
+/* --- SECCIÓN SOBRE MÍ (ESTILOS PARA TU FOTO) --- */
+.about-section {
+    background-color: var(--card-bg);
+    padding: 100px 20px;
+    border-top: 4px solid var(--accent-orange);
+    border-bottom: 4px solid var(--accent-blue);
+}
+
+.about-left {
+    display: table-cell;
+    width: 45%;
+    vertical-align: middle;
+    text-align: center;
+    padding-right: 40px;
+}
+
+.about-right {
+    display: table-cell;
+    width: 55%;
+    vertical-align: middle;
+    padding-left: 20px;
+}
+
+/* Contenedor con estética radical/inclinada para tu foto */
+.profile-circle {
+    width: 320px;
+    height: 320px;
+    margin: 0 auto;
+    border: 6px solid var(--accent-orange);
+    box-shadow: 10px 10px 0px var(--accent-blue);
+    transform: rotate(-3deg);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background-color: #222;
+    overflow: hidden;
+    border-radius: 22px;
+}
+
+.profile-circle:hover {
+    transform: rotate(0deg) scale(1.02);
+    box-shadow: 5px 5px 0px var(--accent-orange);
+}
+
+.section-title {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    color: var(--text-main);
+}
+
+.about-right p {
+    font-size: 1.1rem;
+    color: var(--text-muted);
+    margin-bottom: 15px;
+}
+
+/* --- BARRA DE NAVEGACIÓN --- */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: rgba(15, 17, 21, 0.95);
+    border-bottom: 2px solid var(--border-color);
+    z-index: 1000;
+    padding: 15px 0;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: block;
+}
+
+.logo {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    color: var(--text-main);
+    text-decoration: none;
+    font-size: 1.5rem;
+    float: left;
+}
+
+.logo .divider {
+    color: var(--accent-orange);
+}
+
+.nav-links {
+    list-style: none;
+    float: right;
+    margin-top: 5px;
+}
+
+.nav-links li {
+    display: inline-block;
+    margin-left: 25px;
+}
+
+.nav-links a {
+    color: var(--text-muted);
+    text-decoration: none;
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: var(--accent-blue);
+}
+
+/* --- HERO BIENVENIDA --- */
+.hero-section {
+    height: 80vh;
+    background: linear-gradient(rgba(15,17,21,0.85), rgba(15,17,21,0.95)), url('https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&q=80&w=1200') no-repeat center center/cover;
+    display: table;
+    width: 100%;
+    text-align: center;
+    padding-top: 80px;
+}
+
+.hero-content {
+    display: table-cell;
+    vertical-align: middle;
+}
+
+.hero-section h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 4.5rem;
+    text-transform: uppercase;
+    color: var(--text-main);
+    margin-bottom: 20px;
+    letter-spacing: -2px;
+}
+
+.hero-section p {
+    font-size: 1.3rem;
+    color: var(--text-muted);
+    max-width: 700px;
+    margin: 0 auto 40px auto;
+}
+
+/* --- BOTONES --- */
+.btn-primary {
+    display: inline-block;
+    background-color: var(--accent-orange);
+    color: var(--text-main);
+    padding: 12px 30px;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #ff0000;
+}
+
+/* --- MIS PASIONES (TARJETAS) --- */
+.center { text-align: center; }
+.section-subtitle { color: var(--text-muted); margin-bottom: 50px; }
+
+.cards-container {
+    display: table;
+    width: 100%;
+    table-layout: fixed;
+}
+
+.card {
+    display: table-cell;
+    background-color: var(--card-bg);
+    padding: 40px 25px;
+    border: 2px solid var(--border-color);
+    border-radius: 12px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: var(--accent-blue);
+}
+
+.card-icon {
+    font-size: 2.5rem;
+    color: var(--accent-orange);
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    font-family: 'Montserrat', sans-serif;
+    margin-bottom: 15px;
+}
+
+.card ul {
+    list-style: none;
+    text-align: left;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+.card ul li { margin-bottom: 10px; }
+.card ul li i { color: var(--accent-blue); margin-right: 8px; }
+
+/* --- GALERÍA --- */
+.gallery-tabs { text-align: center; margin-bottom: 30px; }
+.tab-btn {
+    background: none;
+    border: 2px solid var(--border-color);
+    color: var(--text-muted);
+    padding: 10px 25px;
+    font-weight: 700;
+    text-transform: uppercase;
+    cursor: pointer;
+    margin: 0 5px;
+    transition: all 0.3s;
+}
+.tab-btn.active, .tab-btn:hover {
+    background-color: var(--accent-blue);
+    color: var(--bg-dark);
+    border-color: var(--accent-blue);
+}
+
+.gallery-grid { display: none; width: 100%; }
+.gallery-grid.active { display: block; }
+
+.gallery-item {
+    width: 23%;
+    display: inline-block;
+    margin: 1%;
+    background-color: var(--card-bg);
+    border: 2px solid var(--border-color);
+    height: 180px;
+    position: relative;
+    border-radius: 8px;
+}
+
+.item-placeholder {
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: var(--text-muted);
+}
+.item-placeholder i { font-size: 2rem; display: block; margin-bottom: 10px; color: var(--accent-orange); }
+
+/* --- FORMULARIO DE CONTACTO --- */
+.max-width-600 { max-width: 600px; margin: 0 auto; }
+.contact-form { background-color: var(--card-bg); padding: 40px; border-radius: 12px; border: 2px solid var(--border-color); }
+.form-group { margin-bottom: 20px; }
+.form-group label { display: block; margin-bottom: 8px; font-weight: 500; color: var(--text-muted); text-transform: uppercase; font-size: 0.85rem; }
+.form-group input, .form-group select, .form-group textarea {
+    width: 100%; padding: 12px; background-color: var(--bg-dark); border: 2px solid var(--border-color); color: var(--text-main); border-radius: 6px; font-family: inherit;
+}
+.form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: var(--accent-orange); outline: none; }
+.btn-submit {
+    width: 100%; background-color: var(--accent-blue); color: var(--bg-dark); border: none; padding: 15px; font-weight: 700; text-transform: uppercase; cursor: pointer; font-size: 1rem; border-radius: 6px; transition: background 0.3s;
+}
+.btn-submit:hover { background-color: #008ba3; color: white; }
+
+/* --- FOOTER --- */
+.footer { text-align: center; padding: 40px 20px; border-top: 2px solid var(--border-color); }
+.social-icons a { color: var(--text-muted); font-size: 2rem; text-decoration: none; transition: color 0.3s; }
+.social-icons a:hover { color: var(--accent-orange); }
+.copyright { color: var(--text-muted); font-size: 0.85rem; margin-top: 15px; }
+
+/* --- PRELOADER ANIMADO --- */
+#preloader-overlay { position: fixed; top:0; left:0; width:100%; height:100%; background-color: var(--bg-dark); z-index: 9999; display: block; }
+#preloader-overlay.fade-out { display: none !important; }
+#loader-container { position: absolute; top:50%; left:50%; transform: translate(-50%, -50%); text-align: center; }
+.loading-circle { width: 60px; height: 60px; border: 4px solid var(--border-color); border-top-color: var(--accent-orange); border-radius: 50%; display: inline-block; animation: spin 1s infinite linear; }
+#loading-percentage { font-family: 'Montserrat', sans-serif; font-size: 2rem; font-weight: 900; margin-top: 10px; }
+.loader-status { color: var(--text-muted); font-size: 0.8rem; letter-spacing: 2px; margin-top: 5px; }
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* --- WIDGET CHATBOT IA --- */
+#chat-trigger-btn { position: fixed; bottom: 30px; right: 30px; width: 60px; height: 60px; background-color: var(--accent-orange); border: none; border-radius: 50%; color: white; font-size: 1.5rem; cursor: pointer; z-index: 2000; box-shadow: 0 4px 15px rgba(255,87,34,0.4); }
+.chat-trigger-hide { display: none !important; }
+
+#ai-chat-widget { position: fixed; bottom: 30px; right: 30px; width: 350px; height: 450px; background-color: var(--card-bg); border: 2px solid var(--border-color); border-radius: 16px; z-index: 2000; display: block; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.5); }
+.chat-collapsed { display: none !important; }
+
+#chat-header { background-color: #1e222b; padding: 15px; border-bottom: 2px solid var(--border-color); }
+.chat-user-info { float: left; }
+.chat-avatar { width: 35px; height: 35px; background-color: var(--accent-blue); border-radius: 50%; text-align: center; line-height: 35px; float: left; margin-right: 10px; color: var(--bg-dark); }
+#chat-header h4 { font-size: 0.95rem; margin: 0; }
+.chat-status { font-size: 0.75rem; color: var(--text-muted); }
+#close-chat-btn { float: right; background: none; border: none; color: var(--text-muted); font-size: 1.2rem; cursor: pointer; margin-top: 5px; }
+
+#chat-body { height: 320px; padding: 15px; overflow-y: auto; background-color: var(--bg-dark); clear: both; }
+.message { padding: 10px 14px; border-radius: 8px; margin-bottom: 10px; max-width: 85%; font-size: 0.9rem; clear: both; }
+.bot-message { background-color: var(--card-bg); color: var(--text-main); float: left; border-left: 3px solid var(--accent-blue); }
+.user-message { background-color: var(--accent-orange); color: white; float: right; }
+
+#chat-input-area { padding: 10px; background-color: #1e222b; border-top: 2px solid var(--border-color); }
+#chat-message-input { width: 83%; padding: 8px; background: var(--bg-dark); border: 1px solid var(--border-color); color: white; border-radius: 4px; }
+#send-chat-btn { width: 15%; background: none; border: none; color: var(--accent-blue); font-size: 1.1rem; cursor: pointer; float: right; margin-top: 8px; }
+
+.smartwatch-view { display: none; }
+
+/* --- RESPONSIVO PARA MÓVILES --- */
+@media (max-width: 768px) {
+    .grid-2-col { display: block; }
+    .about-left, .about-right { display: block; width: 100%; padding: 0; }
+    .about-left { margin-bottom: 40px; }
+    .profile-circle { width: 260px; height: 260px; }
+    .hero-section h1 { font-size: 2.8rem; }
+    .card { display: block; width: 100%; margin: 0 0 20px 0; }
+    .gallery-item { width: 46%; margin: 2%; }
+    .nav-links { display: none; }
+}
